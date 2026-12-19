@@ -1,5 +1,5 @@
 # 💫 About Me:
-Analytics Professional with 4+ years of experience delivering SQL‑driven insights, advanced Excel & PowerPoint models, and visual analytics for commercial‑focused businesses. Skilled at synthesizing complex data into actionable recommendations for senior leadership, managing global stakeholder groups, and supporting real‑estate‑related decision‑making. Strong problem‑solving mindset, meticulous data validation, and proven ability to thrive in fast‑paced, ambiguous environments..<br>
+AI & Analytics Lead with 4+ years of experience (Executive MBA in Business Analytics, 2026) building applied Machine Learning, Generative AI, and RAG systems on Google Cloud Platform. At Concentrix (Google Process), I built an end-to-end hazard early warning system (Cloud Run, Cloud Storage, BigQuery, Gemini Studio) for 15+ global teams, an event-driven RAG pipeline (Pub/Sub, Eventarc, pgvector, FastAPI, Docker) with automated LLM-as-a-Judge evals, and automations saving 20 hrs/week. Previously reduced SQL reporting latency by 18% at Physics Wallah and improved ETL efficiency by 50% and workflow turnaround by 70% at Digiaccel Learning..<br>
 
 
 ## 🌐 Connect with me :
