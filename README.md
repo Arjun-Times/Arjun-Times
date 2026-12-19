@@ -58,22 +58,6 @@ AI & Analytics Lead with **4+ years of experience** and an **Executive MBA in Bu
 
 ---
 
-## 💼 Experience
-
-- **Lead – Analytics & Research · Concentrix (Google Process)** *(Apr 2026 – Present)*
-  - Built an end-to-end global hazard early warning system on GCP (Cloud Run, Cloud Storage, BigQuery) combining an ML text classifier and Gemini Studio LLM severity scoring to alert **15+ international teams** (e.g., Philippines, Japan).
-  - Architected an asynchronous, event-driven RAG pipeline (Cloud Storage, Pub/Sub, Eventarc, Floci-GCP, Docker, pgvector) with a containerized FastAPI retrieval service, Secret Manager, and automated LLM-as-a-Judge telemetry logged to BigQuery.
-  - Built an AI chatbot guiding **120+ team members** to the right request form and deployed Google Apps Script + Python automations saving **20 hours/week**; awarded the **Rising Star Award** within 6 months (delivering projects including *Odin* and *Nexus*).
-- **Associate Manager – Analytics · Physics Wallah** *(Nov 2025 – Jan 2026)*
-  - Optimized production SQL queries to cut reporting data latency by **18%** and built interactive Power BI & Excel dashboards from EDA.
-- **Analyst – Ops & Analytics Team · Digiaccel Learning** *(May 2024 – Nov 2025)*
-  - Automated Python ETL pipelines across **10+ enterprise client programs** (Amazon, HUL, Godrej, Orkla), improving operational efficiency by **50%**.
-  - Built Power Automate email-based approval workflows cutting turnaround time by **70%**, alongside daily Excel root-cause leadership reports.
-- **Senior Research Analyst · Traverse Strategy Consultants** *(Dec 2021 – Dec 2023)*
-  - Managed and validated quantitative research datasets across **10+ major projects** using MySQL, OLAP, SQL, and advanced Excel visualizations.
-
----
-
 ## 🚀 Featured Projects
 
 - **[MindMetrics — Mental Health Score Predictor](https://mindmetrics-ml-powered-well-being.onrender.com)**  
